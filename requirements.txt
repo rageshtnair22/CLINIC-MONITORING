@@ -1,3 +1,0 @@
-flask
-gunicorn
-markupsafe==2.0.1
